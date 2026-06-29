@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Tran
 
-<!--
-**candybbi3110/candybbi3110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at Ho Chi Minh City University of Technology, focusing on systems programming, operating systems, parallel computing, and backend infrastructure.
 
-Here are some ideas to get you started:
+## Current Focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- C/C++ programming
+- Linux, Git, and CMake
+- Operating Systems fundamentals
+- OpenMP and performance benchmarking
+
+## 2026 Learning Roadmap
+
+- Build C++ benchmarking tools
+- Practice OpenMP performance experiments
+- Study Operating Systems through small projects
+- Build portfolio projects for internship applications
+
+## Planned Projects
+
+- cpp-benchmark-runner
+- openmp-performance-benchmark-lab
+- os-process-scheduler-simulator
